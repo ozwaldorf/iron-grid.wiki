@@ -1,5 +1,3 @@
-# 12 Columns
-
 Our standard grid has 12 columns. No matter the size of the browser, each of these columns will always have an equal width.
 
 ![1](https://raw.githubusercontent.com/The5heepDev/iron-grid/master/img/1.png)
